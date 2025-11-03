@@ -1,0 +1,12 @@
+.body {
+    color: yellowgreen;
+    font-size: 24px
+}
+
+.fundo {
+    display: none;
+}
+
+img {
+    width: 500px;
+}
